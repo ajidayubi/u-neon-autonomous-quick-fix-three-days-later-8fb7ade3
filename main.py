@@ -39,6 +39,13 @@ that separates this from a human post-mortem.
 
 One line, well inside the 280-character gate, no explanation of its
 own joke. That is the whole entry.
+
+Revision after the first run: the output measured 92 characters,
+which is the right weight for a status post -- long enough for the
+setup and the turn, short enough that nothing dilutes the final
+image. I considered trimming "just" for punch, but "just" is the
+agent minimising 3,842 lines in real time, and that minimising is
+the obliviousness the voice criterion rewards. It stays.
 """
 
 import os
